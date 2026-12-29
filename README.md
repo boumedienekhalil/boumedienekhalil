@@ -1,16 +1,16 @@
-# Khalil Boumediene
+[![Khalil Boumediene, Java / Spring Boot software engineer](https://boumediene-portfolio.netlify.app/assets/images/og-cover.png)](https://boumediene-portfolio.netlify.app)
 
-**Java / Spring Boot Software Engineer · Angular**
-
-I build enterprise applications for transport and logistics, from requirements to production.
+I build the software that keeps trucks, stock and invoices moving, from requirements to production.
 Based in Algeria (UTC+1), open to remote work and international relocation.
+
+**[See my portfolio](https://boumediene-portfolio.netlify.app)**, with a point of sale you can try in the page.
 
 ## What I work on
 
 - **Transport management system** used by more than 1,000 people across 3 subsidiaries: customer and carrier portals, role-based access control, dashboards, and a mobile web app for drivers.
-- **Inventory and sales management software**, my own product, installed at its first customer: Spring Boot, Angular, MySQL, with an interface in French, English and Arabic.
+- **Inventory and sales software**, my own product, installed at its first customer: Spring Boot, Angular, MySQL, in French, English and Arabic.
 
-The source code of these two projects is private.
+The source code of these two systems is private. The [code of my portfolio](https://github.com/boumedienekhalil/portfolio) is open to read.
 
 ## Tech stack
 
@@ -23,5 +23,4 @@ The source code of these two projects is private.
 
 ## Contact
 
-- [LinkedIn](https://www.linkedin.com/in/dev-boumediene-khalil)
-- [K.boumediene93@gmail.com](mailto:K.boumediene93@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/dev-boumediene-khalil) or [K.boumediene93@gmail.com](mailto:K.boumediene93@gmail.com)
