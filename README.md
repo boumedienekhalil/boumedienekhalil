@@ -10,7 +10,12 @@ Based in Algeria (UTC+1), open to remote work and international relocation.
 - **Transport management system** used by more than 1,000 people across 3 subsidiaries: customer and carrier portals, role-based access control, dashboards, and a mobile web app for drivers.
 - **Inventory and sales software**, my own product, installed at its first customer: Spring Boot, Angular, MySQL, in French, English and Arabic.
 
-The source code of these two systems is private. The [code of my portfolio](https://github.com/boumedienekhalil/portfolio) is open to read.
+The source code of these two systems is private.
+
+## Code you can read
+
+- **[Mes offres](https://github.com/boumedienekhalil/mes-offres)**: a local job search assistant that collects offers from public APIs, scores them against a profile and tracks applications. Java 17, Spring Boot, JPA, Angular, JUnit 5.
+- **[Portfolio](https://github.com/boumedienekhalil/portfolio)**: an animated bilingual site with a playable point of sale. Angular 21, TypeScript.
 
 ## Tech stack
 
